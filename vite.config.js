@@ -29,7 +29,13 @@ export default defineConfig({
       },
       workbox: {
         globPatterns: ['**/*.{js,css,html,svg,png}'],
-        navigateFallback: 'index.html'
+        navigateFallback: 'index.html',
+        runtimeCaching: [
+          { urlPattern: /free-exercise-db\/main\/dist\/exercises\.json$/, handler: 'StaleWhileRevalidate',
+            options: { cacheName: 'ex-data', cacheableResponse: { statuses: [0, 200] } } },
+          { urlPattern: /free-exercise-db\/main\/exercises\/.+\.(jpg|png)$/, handler: 'CacheFirst',
+            options: { cacheName: 'ex-images', expiration: { maxEntries: 400 }, cacheableResponse: { statuses: [0, 200] } } }
+        ]
       }
     })
   ]

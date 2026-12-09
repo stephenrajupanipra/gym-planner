@@ -1,98 +1,65 @@
 import { useEffect, useState } from 'react'
+import { useLibrary } from './data/data.js'
+import Library from './Library.jsx'
+import Detail from './Detail.jsx'
 
-const TABS = [
-  { id: 'library', label: 'Library' },
-  { id: 'plan', label: 'Plan' }
-]
+const TABS = [{ id: 'library', label: 'Library' }, { id: 'plan', label: 'Plan' }]
 
 function useOnline() {
-  const [online, setOnline] = useState(navigator.onLine)
+  const [on, setOn] = useState(navigator.onLine)
   useEffect(() => {
-    const on = () => setOnline(true)
-    const off = () => setOnline(false)
-    window.addEventListener('online', on)
-    window.addEventListener('offline', off)
-    return () => {
-      window.removeEventListener('online', on)
-      window.removeEventListener('offline', off)
-    }
+    const u = () => setOn(navigator.onLine)
+    addEventListener('online', u); addEventListener('offline', u)
+    return () => { removeEventListener('online', u); removeEventListener('offline', u) }
   }, [])
-  return online
+  return on
 }
 
 function useInstall() {
-  const [prompt, setPrompt] = useState(null)
-  const installed = window.matchMedia('(display-mode: standalone)').matches
+  const [p, setP] = useState(null)
   useEffect(() => {
-    const handler = (e) => {
-      e.preventDefault()
-      setPrompt(e)
-    }
-    window.addEventListener('beforeinstallprompt', handler)
-    return () => window.removeEventListener('beforeinstallprompt', handler)
+    const h = (e) => { e.preventDefault(); setP(e) }
+    addEventListener('beforeinstallprompt', h)
+    return () => removeEventListener('beforeinstallprompt', h)
   }, [])
-  const install = async () => {
-    if (!prompt) return
-    prompt.prompt()
-    await prompt.userChoice
-    setPrompt(null)
-  }
-  return { installed, canInstall: !!prompt, install }
+  return p && (async () => { p.prompt(); await p.userChoice; setP(null) })
 }
 
 export default function App() {
   const [tab, setTab] = useState('library')
+  const [detail, setDetail] = useState(null)
   const online = useOnline()
-  const { installed, canInstall, install } = useInstall()
+  const install = useInstall()
+  const lib = useLibrary()
+  const item = lib.items.find((i) => i.id === detail)
+
+  useEffect(() => {
+    const f = () => setDetail(null)
+    addEventListener('popstate', f)
+    return () => removeEventListener('popstate', f)
+  }, [])
+  const open = (id) => { history.pushState({}, ''); setDetail(id) }
 
   return (
     <div className="flex h-full flex-col bg-stone-50 text-stone-900 dark:bg-stone-950 dark:text-stone-100">
       <header className="flex items-center justify-between bg-[#0f6e7a] px-4 pb-3 pt-[calc(0.75rem+env(safe-area-inset-top))] text-white">
         <h1 className="text-xl font-semibold">Gym Planner</h1>
-        <span className="rounded-full bg-white/20 px-3 py-1 text-sm">
-          {online ? 'Online' : 'Offline'}
-        </span>
-      </header>
-
-      <main className="flex-1 overflow-y-auto p-4">
-        <h2 className="mb-2 text-lg font-semibold">
-          {tab === 'library' ? 'Exercise library' : 'Weekly plan'}
-        </h2>
-        <p className="mb-4 text-stone-600 dark:text-stone-400">
-          {tab === 'library'
-            ? 'Coming in the next phase.'
-            : 'Coming in a later phase.'}
-        </p>
-
-        <div className="rounded-xl border border-stone-200 p-4 dark:border-stone-800">
-          <p className="mb-3 font-medium">App status</p>
-          <ul className="mb-3 space-y-1 text-sm text-stone-600 dark:text-stone-400">
-            <li>Installed: {installed ? 'yes' : 'no'}</li>
-            <li>Offline shell: ready after first load</li>
-          </ul>
-          {canInstall && (
-            <button
-              onClick={install}
-              className="h-12 w-full rounded-xl bg-[#0f6e7a] font-medium text-white active:opacity-80"
-            >
-              Install app
-            </button>
-          )}
+        <div className="flex items-center gap-2">
+          {install && <button onClick={install} className="h-9 rounded-full bg-white px-3 text-sm font-medium text-[#0f6e7a]">Install</button>}
+          <span className="rounded-full bg-white/20 px-3 py-1 text-sm">{online ? 'Online' : 'Offline'}</span>
         </div>
+      </header>
+      <main className="flex-1 overflow-y-auto px-4 pb-4">
+        <div className={tab === 'library' && !item ? '' : 'hidden'}>
+          <Library {...lib} onOpen={open} />
+        </div>
+        {tab === 'library' && item && <Detail item={item} onBack={() => history.back()} />}
+        {tab === 'plan' && <p className="py-6 text-stone-500">Plan builder arrives in the next phase.</p>}
       </main>
-
       <nav className="grid grid-cols-2 border-t border-stone-200 bg-white pb-[env(safe-area-inset-bottom)] dark:border-stone-800 dark:bg-stone-900">
         {TABS.map((t) => (
-          <button
-            key={t.id}
-            onClick={() => setTab(t.id)}
-            className={
-              'h-14 text-base font-medium ' +
-              (tab === t.id
-                ? 'text-[#0f6e7a] dark:text-teal-300'
-                : 'text-stone-500')
-            }
-          >
+          <button key={t.id} onClick={() => { setTab(t.id); setDetail(null) }}
+            className={'h-14 text-base font-medium ' + (tab === t.id ? 'text-[#0f6e7a] dark:text-teal-300' : 'text-stone-500')}>
             {t.label}
           </button>
         ))}

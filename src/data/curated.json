@@ -1,0 +1,581 @@
+[
+{
+"id": "flat-barbell-bench-press",
+"name": "Flat Barbell Bench Press",
+"group": "Push",
+"benefits": "Builds chest, shoulder and triceps strength; the main heavy upper-body press.",
+"ds": "Barbell_Bench_Press_-_Medium_Grip"
+},
+{
+"id": "overhead-dumbbell-press",
+"name": "Overhead Dumbbell Press",
+"group": "Push",
+"benefits": "Builds shoulder and triceps strength; dumbbells even out left-right gaps.",
+"ds": "Dumbbell_Shoulder_Press"
+},
+{
+"id": "incline-dumbbell-press",
+"name": "Incline Dumbbell Press",
+"group": "Push",
+"benefits": "Targets the upper chest and front shoulders.",
+"ds": "Incline_Dumbbell_Press"
+},
+{
+"id": "cable-lateral-raise",
+"name": "Cable Lateral Raise",
+"group": "Push",
+"benefits": "Widens the shoulders by loading the side delts with constant tension.",
+"ds": "Cable_Seated_Lateral_Raise"
+},
+{
+"id": "cable-chest-fly",
+"name": "Cable Chest Fly",
+"group": "Push",
+"benefits": "Isolates the chest with a deep stretch and constant tension.",
+"ds": "Cable_Crossover"
+},
+{
+"id": "overhead-rope-triceps-extension",
+"name": "Overhead Rope Triceps Extension",
+"group": "Push",
+"benefits": "Trains the long head of the triceps, the biggest part of the arm.",
+"ds": "Cable_Rope_Overhead_Triceps_Extension"
+},
+{
+"id": "triceps-rope-pushdown",
+"name": "Triceps Rope Pushdown",
+"group": "Push",
+"benefits": "Isolates the triceps; easy on the elbows and good for high reps.",
+"ds": "Triceps_Pushdown_-_Rope_Attachment"
+},
+{
+"id": "pull-ups",
+"name": "Pull-Ups",
+"group": "Pull",
+"benefits": "Builds a wide back and strong biceps with just bodyweight.",
+"ds": "Pullups"
+},
+{
+"id": "barbell-row",
+"name": "Barbell Row",
+"group": "Pull",
+"benefits": "Thickens the back and builds pulling strength and posture.",
+"ds": "Bent_Over_Barbell_Row"
+},
+{
+"id": "seated-cable-row",
+"name": "Seated Cable Row",
+"group": "Pull",
+"benefits": "Trains the mid-back and lats with a stable, controlled pull.",
+"ds": "Seated_Cable_Rows"
+},
+{
+"id": "wide-grip-lat-pulldown",
+"name": "Wide-Grip Lat Pulldown",
+"group": "Pull",
+"benefits": "Builds lat width; a pull-up alternative with adjustable load.",
+"ds": "Wide-Grip_Lat_Pulldown"
+},
+{
+"id": "face-pull",
+"name": "Face Pull",
+"group": "Pull",
+"benefits": "Strengthens rear delts and upper back; good for shoulder health.",
+"ds": "Face_Pull"
+},
+{
+"id": "reverse-pec-deck",
+"name": "Reverse Pec Deck",
+"group": "Pull",
+"benefits": "Targets rear delts for balanced, healthier shoulders.",
+"ds": "Reverse_Machine_Flyes"
+},
+{
+"id": "dumbbell-bicep-curl",
+"name": "Dumbbell Bicep Curl",
+"group": "Pull",
+"benefits": "Isolates the biceps and fixes left-right imbalances.",
+"ds": "Dumbbell_Bicep_Curl"
+},
+{
+"id": "barbell-back-squat",
+"name": "Barbell Back Squat",
+"group": "Legs",
+"benefits": "Builds quads, glutes and overall leg and core strength.",
+"ds": "Barbell_Full_Squat"
+},
+{
+"id": "romanian-deadlift",
+"name": "Romanian Deadlift",
+"group": "Legs",
+"benefits": "Strengthens hamstrings, glutes and lower back through a hip hinge.",
+"ds": "Romanian_Deadlift"
+},
+{
+"id": "bulgarian-split-squat",
+"name": "Bulgarian Split Squat",
+"group": "Legs",
+"benefits": "Builds single-leg strength and balance; tough on quads and glutes.",
+"muscles": [
+"quadriceps",
+"glutes"
+],
+"equipment": "dumbbell",
+"steps": [
+"Rest your rear foot on a bench behind you.",
+"Lower straight down until the front thigh is parallel.",
+"Drive through the front heel to stand."
+]
+},
+{
+"id": "single-leg-rdl",
+"name": "Single-Leg RDL",
+"group": "Legs",
+"benefits": "Builds hamstring, glute and balance strength; steadies the hips.",
+"muscles": [
+"hamstrings",
+"glutes"
+],
+"equipment": "dumbbell",
+"steps": [
+"Stand on one leg holding a dumbbell in the opposite hand.",
+"Hinge at the hip, back leg rising behind you, back flat.",
+"Return to standing by squeezing the glute."
+]
+},
+{
+"id": "hamstring-curl",
+"name": "Hamstring Curl",
+"group": "Legs",
+"benefits": "Isolates the hamstrings; helps knee stability and sprint speed.",
+"ds": "Lying_Leg_Curls"
+},
+{
+"id": "standing-calf-raise",
+"name": "Standing Calf Raise",
+"group": "Legs",
+"benefits": "Builds calf strength for running, jumping and ankle stability.",
+"ds": "Standing_Calf_Raises"
+},
+{
+"id": "reverse-incline-treadmill-walk",
+"name": "Reverse Incline Treadmill Walk",
+"group": "Legs",
+"benefits": "Loads the quads with low impact; knee-friendly conditioning.",
+"muscles": [
+"quadriceps"
+],
+"equipment": "machine",
+"steps": [
+"Stop the belt, step on facing the back of the treadmill and hold the rails.",
+"Set a mild incline and slow speed (1-3 km/h).",
+"Walk backward with short, controlled steps for 8-10 min."
+]
+},
+{
+"id": "tempo-run",
+"name": "Tempo Run",
+"group": "Cardio",
+"benefits": "Raises your lactate threshold so you can hold a faster pace longer.",
+"muscles": [
+"quadriceps",
+"hamstrings",
+"calves"
+],
+"equipment": "body only",
+"steps": [
+"Run 1 km easy to warm up.",
+"Run at a comfortably hard pace you could hold for about an hour.",
+"Finish with 1 km easy to cool down."
+]
+},
+{
+"id": "long-run",
+"name": "Long Run",
+"group": "Cardio",
+"benefits": "Builds aerobic endurance and a base for faster running.",
+"muscles": [
+"quadriceps",
+"hamstrings",
+"calves"
+],
+"equipment": "body only",
+"steps": [
+"Keep an easy, conversational pace.",
+"Drink and fuel on runs longer than an hour.",
+"Walk a few minutes at the end to cool down."
+]
+},
+{
+"id": "plank",
+"name": "Plank",
+"group": "Core & Isometric",
+"benefits": "Builds core endurance and a stable spine.",
+"ds": "Plank"
+},
+{
+"id": "side-plank",
+"name": "Side Plank",
+"group": "Core & Isometric",
+"benefits": "Strengthens obliques and hip stabilizers; protects the lower back.",
+"muscles": [
+"obliques"
+],
+"equipment": "body only",
+"steps": [
+"Lie on your side, elbow under shoulder.",
+"Lift your hips so the body is a straight line and hold."
+]
+},
+{
+"id": "wall-sit",
+"name": "Wall Sit",
+"group": "Core & Isometric",
+"benefits": "Builds quad endurance with zero joint movement.",
+"muscles": [
+"quadriceps"
+],
+"equipment": "body only",
+"steps": [
+"Lean your back on a wall, slide down until knees are at 90 degrees.",
+"Keep knees over ankles and hold."
+]
+},
+{
+"id": "dead-hang",
+"name": "Dead Hang",
+"group": "Core & Isometric",
+"benefits": "Builds grip strength and decompresses the shoulders and spine.",
+"muscles": [
+"forearms",
+"lats"
+],
+"equipment": "other",
+"steps": [
+"Grab a pull-up bar with an overhand grip, arms straight.",
+"Hang with shoulders slightly pulled down and hold."
+]
+},
+{
+"id": "glute-bridge-hold",
+"name": "Glute Bridge Hold",
+"group": "Core & Isometric",
+"benefits": "Builds glute and hamstring endurance; supports the lower back.",
+"ds": "Butt_Lift_Bridge"
+},
+{
+"id": "copenhagen-plank",
+"name": "Copenhagen Plank",
+"group": "Core & Isometric",
+"benefits": "Strengthens the inner thighs; helps prevent groin strains.",
+"muscles": [
+"adductors",
+"abdominals"
+],
+"equipment": "other",
+"steps": [
+"Lie on your side, top leg on a bench, bottom leg hanging below.",
+"Lift your hips so the body is a straight line and hold."
+]
+},
+{
+"id": "hollow-hold",
+"name": "Hollow Hold",
+"group": "Core & Isometric",
+"benefits": "Builds deep core tension used in gymnastics and heavy lifts.",
+"muscles": [
+"abdominals"
+],
+"equipment": "body only",
+"steps": [
+"Lie on your back, press your lower back into the floor.",
+"Lift shoulders and straight legs off the floor and hold."
+]
+},
+{
+"id": "spanish-squat-hold",
+"name": "Spanish Squat Hold",
+"group": "Core & Isometric",
+"benefits": "Loads the quads while sparing the kneecap; used for knee rehab.",
+"muscles": [
+"quadriceps"
+],
+"equipment": "bands",
+"steps": [
+"Loop a strong band behind your knees, anchor it and lean back on it.",
+"Sit into a shallow squat with shins vertical and hold."
+]
+},
+{
+"id": "l-sit",
+"name": "L-Sit",
+"group": "Core & Isometric",
+"benefits": "Builds core, hip flexor and triceps strength.",
+"muscles": [
+"abdominals",
+"triceps"
+],
+"equipment": "other",
+"steps": [
+"Support yourself on parallel bars or the floor with straight arms.",
+"Lift your straight legs in front of you and hold."
+]
+},
+{
+"id": "box-jump",
+"name": "Box Jump",
+"group": "Plyometric",
+"benefits": "Builds explosive leg power and landing control.",
+"ds": "Box_Jump_Multiple_Response"
+},
+{
+"id": "jump-squat",
+"name": "Jump Squat",
+"group": "Plyometric",
+"benefits": "Trains explosive power from the quads and glutes.",
+"ds": "Freehand_Jump_Squat"
+},
+{
+"id": "broad-jump",
+"name": "Broad Jump",
+"group": "Plyometric",
+"benefits": "Builds horizontal power for sprinting and jumping.",
+"muscles": [
+"quadriceps",
+"glutes"
+],
+"equipment": "body only",
+"steps": [
+"Swing your arms back and squat down.",
+"Jump forward as far as you can and land softly, then reset."
+]
+},
+{
+"id": "skater-jumps",
+"name": "Skater Jumps",
+"group": "Plyometric",
+"benefits": "Builds lateral power and single-leg balance.",
+"muscles": [
+"glutes",
+"quadriceps"
+],
+"equipment": "body only",
+"steps": [
+"Leap sideways from one leg to the other.",
+"Land softly, sweep the back leg behind you, and repeat."
+]
+},
+{
+"id": "pogo-hops",
+"name": "Pogo Hops",
+"group": "Plyometric",
+"benefits": "Builds stiff, springy ankles and calves for running economy.",
+"muscles": [
+"calves"
+],
+"equipment": "body only",
+"steps": [
+"Stand tall with knees nearly straight.",
+"Hop quickly using only your ankles and land softly."
+]
+},
+{
+"id": "split-squat-jumps",
+"name": "Split Squat Jumps",
+"group": "Plyometric",
+"benefits": "Builds explosive single-leg power and coordination.",
+"ds": "Split_Jump"
+},
+{
+"id": "depth-jump",
+"name": "Depth Jump",
+"group": "Plyometric",
+"benefits": "Trains fast reactive power; advanced, use low boxes.",
+"ds": "Linear_Depth_Jump"
+},
+{
+"id": "burpee",
+"name": "Burpee",
+"group": "Plyometric",
+"benefits": "Full-body conditioning that builds power and endurance.",
+"ds": "Burpees"
+},
+{
+"id": "plyo-push-up",
+"name": "Plyo Push-Up",
+"group": "Plyometric",
+"benefits": "Builds explosive chest, shoulder and triceps power.",
+"ds": "Plyo_Push-up"
+},
+{
+"id": "leg-swings",
+"name": "Leg Swings",
+"group": "Warm-up",
+"benefits": "Opens up the hips and hamstrings before training.",
+"muscles": [
+"hamstrings",
+"hip flexors"
+],
+"equipment": "body only",
+"steps": [
+"Hold a support and swing one leg forward and back.",
+"Keep your torso tall; then swing side to side."
+]
+},
+{
+"id": "walking-lunge-with-twist",
+"name": "Walking Lunge with Twist",
+"group": "Warm-up",
+"benefits": "Warms up hips, legs and spine rotation together.",
+"ds": "Bodyweight_Walking_Lunge"
+},
+{
+"id": "world-s-greatest-stretch",
+"name": "World's Greatest Stretch",
+"group": "Warm-up",
+"benefits": "Opens hips, hamstrings and upper back in one move.",
+"ds": "Worlds_Greatest_Stretch"
+},
+{
+"id": "hip-circles",
+"name": "Hip Circles",
+"group": "Warm-up",
+"benefits": "Loosens the hip joints before squats and runs.",
+"ds": "Standing_Hip_Circles"
+},
+{
+"id": "high-knees",
+"name": "High Knees",
+"group": "Warm-up",
+"benefits": "Raises heart rate and warms up the hip flexors and calves.",
+"muscles": [
+"quadriceps",
+"calves"
+],
+"equipment": "body only",
+"steps": [
+"Run in place, driving your knees to hip height.",
+"Stay on the balls of your feet and pump your arms."
+]
+},
+{
+"id": "a-skips",
+"name": "A-Skips",
+"group": "Warm-up",
+"benefits": "Primes running mechanics and coordination.",
+"muscles": [
+"hip flexors",
+"calves"
+],
+"equipment": "body only",
+"steps": [
+"Skip forward, driving one knee up while the other foot hops.",
+"Snap the lifted foot down under your hip and alternate."
+]
+},
+{
+"id": "cat-cow",
+"name": "Cat-Cow",
+"group": "Warm-up",
+"benefits": "Mobilizes the spine and warms the core.",
+"ds": "Cat_Stretch"
+},
+{
+"id": "band-pull-aparts",
+"name": "Band Pull-Aparts",
+"group": "Warm-up",
+"benefits": "Wakes up rear delts and upper back before pressing.",
+"ds": "Band_Pull_Apart"
+},
+{
+"id": "glute-bridge",
+"name": "Glute Bridge",
+"group": "Warm-up",
+"benefits": "Activates the glutes before squats and deadlifts.",
+"ds": "Butt_Lift_Bridge"
+},
+{
+"id": "hamstring-stretch",
+"name": "Hamstring Stretch",
+"group": "Stretching",
+"benefits": "Restores hamstring length after training.",
+"ds": "Hamstring_Stretch"
+},
+{
+"id": "quad-stretch",
+"name": "Quad Stretch",
+"group": "Stretching",
+"benefits": "Releases tight quads after squats and runs.",
+"ds": "All_Fours_Quad_Stretch"
+},
+{
+"id": "hip-flexor-stretch",
+"name": "Hip Flexor Stretch",
+"group": "Stretching",
+"benefits": "Opens hips tightened by sitting and running.",
+"ds": "Kneeling_Hip_Flexor"
+},
+{
+"id": "pigeon-stretch",
+"name": "Pigeon Stretch",
+"group": "Stretching",
+"benefits": "Deep stretch for glutes and outer hips.",
+"muscles": [
+"glutes"
+],
+"equipment": "body only",
+"steps": [
+"From hands and knees, bring one knee forward behind your wrist.",
+"Slide the other leg back and lower your hips, then hold."
+]
+},
+{
+"id": "calf-stretch",
+"name": "Calf Stretch",
+"group": "Stretching",
+"benefits": "Lengthens calves and eases Achilles tension.",
+"ds": "Seated_Calf_Stretch"
+},
+{
+"id": "doorway-chest-stretch",
+"name": "Doorway Chest Stretch",
+"group": "Stretching",
+"benefits": "Opens tight chest and front shoulders after pressing.",
+"ds": "Chest_And_Front_Of_Shoulder_Stretch"
+},
+{
+"id": "lat-stretch",
+"name": "Lat Stretch",
+"group": "Stretching",
+"benefits": "Lengthens the lats after pulling.",
+"muscles": [
+"lats"
+],
+"equipment": "other",
+"steps": [
+"Hold a post or rack at waist height with one hand.",
+"Sit your hips back and lean away until you feel the side of your back stretch."
+]
+},
+{
+"id": "overhead-triceps-stretch",
+"name": "Overhead Triceps Stretch",
+"group": "Stretching",
+"benefits": "Stretches the triceps and back of the shoulder.",
+"ds": "Triceps_Stretch"
+},
+{
+"id": "figure-4-glute-stretch",
+"name": "Figure-4 Glute Stretch",
+"group": "Stretching",
+"benefits": "Releases glutes and deep hip rotators.",
+"ds": "Lying_Glute"
+},
+{
+"id": "child-s-pose",
+"name": "Child's Pose",
+"group": "Stretching",
+"benefits": "Gently stretches back, hips and lats; calms you down.",
+"ds": "Childs_Pose"
+}
+]
