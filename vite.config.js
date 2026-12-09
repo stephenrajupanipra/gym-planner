@@ -15,8 +15,8 @@ export default defineConfig({
         name: 'Gym Planner',
         short_name: 'Gym',
         description: 'Exercise library and weekly workout planner',
-        theme_color: '#0f6e7a',
-        background_color: '#0f6e7a',
+        theme_color: '#84A282',
+        background_color: '#FEFAF3',
         display: 'standalone',
         orientation: 'portrait',
         start_url: '.',
@@ -28,7 +28,7 @@ export default defineConfig({
         ]
       },
       workbox: {
-        globPatterns: ['**/*.{js,css,html,svg,png}'],
+        globPatterns: ['**/*.{js,css,html,svg,png,woff2,woff}'],
         navigateFallback: 'index.html',
         runtimeCaching: [
           { urlPattern: /free-exercise-db\/main\/dist\/exercises\.json$/, handler: 'StaleWhileRevalidate',

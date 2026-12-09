@@ -1,12 +1,21 @@
 @import "tailwindcss";
-
-html, body, #root { height: 100%; }
-body {
-  margin: 0;
-  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-  -webkit-tap-highlight-color: transparent;
+@theme {
+  --font-sans: "Nunito Variable", system-ui, sans-serif;
+  --color-blush: #F6E2E9;
+  --color-cream: #FEFAF3;
+  --color-mist: #B8CFB3;
+  --color-sage: #84A282;
+  --color-ink: #2B3A2A;
 }
-
+@layer base {
+  *, ::before, ::after { border-radius: 0; }
+  html { color-scheme: light; }
+  button, input { font: inherit; }
+}
+html, body, #root { height: 100%; }
+body { margin: 0; background: var(--color-cream); color: var(--color-ink); -webkit-tap-highlight-color: transparent; }
+:is(button, input, a):focus-visible { outline: 2px solid var(--color-ink); outline-offset: 2px; }
+button:disabled { cursor: not-allowed; }
 .xfade { animation: xfade 2s ease-in-out infinite; }
 @keyframes xfade { 0%, 40% { opacity: 0; } 50%, 90% { opacity: 1; } 100% { opacity: 0; } }
 @media (prefers-reduced-motion: reduce) { .xfade { animation: none; opacity: 0; } }
